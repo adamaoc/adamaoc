@@ -1,6 +1,9 @@
+![channels4_banner](https://github.com/user-attachments/assets/5edc3780-f43a-4aeb-8813-246ed1330bbc)
+
 ## Hi 👋
 
 Thanks for visiting. 
+
 
 <!--
 **adamaoc/adamaoc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
