@@ -4,6 +4,8 @@
 
 Thanks for visiting. 
 
+More coding stuff on [codepen](https://codepen.io/adamaoc)
+
 
 <!--
 **adamaoc/adamaoc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
