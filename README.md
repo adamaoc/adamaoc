@@ -1,6 +1,7 @@
-![channels4_banner](https://github.com/user-attachments/assets/5edc3780-f43a-4aeb-8813-246ed1330bbc)
+![channels4_banner](https://github.com/user-attachments/assets/4ae2895c-54f1-49f4-9e42-c86128a9dab5)
 
-## Hi 👋
+
+## Welcom 👋 Hello World.
 
 Thanks for visiting. 
 
@@ -8,6 +9,7 @@ More about me at [admaoc.com](https://adamaoc.com).
 
 More coding work on [codepen](https://codepen.io/adamaoc)
 
+Building scalable systems, defining frontend architecture, and improving how teams ship software with AI-assisted workflows.
 
 <!--
 **adamaoc/adamaoc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
