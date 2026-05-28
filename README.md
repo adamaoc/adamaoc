@@ -1,7 +1,7 @@
 ![channels4_banner](https://github.com/user-attachments/assets/4ae2895c-54f1-49f4-9e42-c86128a9dab5)
 
 
-## Welcom 👋 Hello World.
+## Welcome 👋 Hello World.
 
 Thanks for visiting. 
 
