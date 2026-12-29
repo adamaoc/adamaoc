@@ -5,7 +5,7 @@
 
 Thanks for visiting. 
 
-More about me at [admaoc.com](https://adamaoc.com).
+More about me at [adamaoc.com](https://adamaoc.com).
 
 More coding work on [codepen](https://codepen.io/adamaoc)
 
